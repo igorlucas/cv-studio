@@ -33,6 +33,14 @@ O repositório no GitHub tem de chamar-se `cv-studio`, na conta `igorlucas`. Em 
 
 No LinkedIn, em Destaques, adiciona os dois PDFs com os títulos "CV — Português" e "CV — English".
 
+## Usando como template
+
+1. No GitHub, clique em **Use this template** para criar sua própria cópia do repositório.
+2. Atualize seus dados em `src/data/cvData.ts` (informações pessoais, experiências, formação e textos).
+3. Substitua a foto em `src/assets/igor-silva-portrait.jpg` (e ajuste o import em `src/components/CvDocument.tsx`, se mudar o nome do arquivo).
+4. (Opcional) Substitua os PDFs estáticos em `public/cv/`.
+5. Em **Settings → Pages**, selecione **GitHub Actions**. O `base` do Vite é ajustado automaticamente para o nome do seu repositório no deploy.
+
 ## Build
 
 ```bash

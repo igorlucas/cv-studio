@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig(({ command }) => ({
-  base: command === 'build' ? '/cv-studio/' : '/',
+  base: process.env.VITE_BASE_PATH || (command === 'build' ? '/cv-studio/' : '/'),
   plugins: [react(), tailwindcss()],
 }))
