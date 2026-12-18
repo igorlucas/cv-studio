@@ -1,4 +1,4 @@
-# Igor Silva — Executive CV Studio (2026)
+# Igor Silva — Modern Executive CV Studio (ATS-Ready)
 
 Interactive 2-page A4 executive CV editor and ATS exporter built with React, TypeScript, Vite, and Tailwind CSS.
 
@@ -23,15 +23,12 @@ npm run dev
 
 Open the local URL shown in your terminal, customize the fields in the sidebar, and click **Exportar PDF** (in the print dialog, ensure margins are set to *None* and *Background graphics* is enabled).
 
-## LinkedIn
+## Online Links
 
-O repositório no GitHub tem de chamar-se `cv-studio`, na conta `igorlucas`. Em Settings → Pages, escolhe **GitHub Actions**. Depois do primeiro push para `main`, estes links ficam estáveis:
-
-- Estúdio: https://igorlucas.github.io/cv-studio/
-- CV em português: https://igorlucas.github.io/cv-studio/cv/Igor_Silva_CV_2026_PT.pdf
-- CV em inglês: https://igorlucas.github.io/cv-studio/cv/Igor_Silva_CV_2026_EN.pdf
-
-No LinkedIn, em Destaques, adiciona os dois PDFs com os títulos "CV — Português" e "CV — English".
+- Estúdio (interativo): https://igorlucas.github.io/cv-studio/
+- CV em português (PDF): https://igorlucas.github.io/cv-studio/cv/Igor_Silva_CV_2026_PT.pdf
+- CV em inglês (PDF): https://igorlucas.github.io/cv-studio/cv/Igor_Silva_CV_2026_EN.pdf
+- CV em texto ATS (Markdown): [EN](exports/Igor_Silva_CV_2026_EN.md) · [PT](exports/Igor_Silva_CV_2026_PT.md)
 
 ## Usando como template
 
